@@ -57,3 +57,7 @@ pwsh -NoProfile -File build/build.ps1
 ## 포함된 외부 구성요소
 
 글자 인식에 [RapidOCR](https://github.com/RapidAI/RapidOCR)과 PaddleOCR 모델(Apache-2.0)을 사용하며, PDF 처리에 PyMuPDF(AGPL-3.0), 화면에 PySide6(LGPL-3.0)를 사용합니다.
+
+## 라이선스
+
+이 프로그램은 [GNU Affero General Public License v3.0](LICENSE)으로 배포합니다. 누구나 무료로 쓰고, 고치고, 다시 배포할 수 있으며, 고쳐서 배포할 때는 같은 라이선스로 소스를 함께 공개해야 합니다. 포함된 PyMuPDF가 AGPL-3.0이어서 같은 라이선스를 따릅니다. 프로그램은 보증 없이 제공됩니다.
