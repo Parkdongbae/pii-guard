@@ -1,0 +1,11 @@
+# 실제 개인정보가 들어 있는 폴더 — 절대 올리지 않음
+example/
+out/
+# 빌드 결과물·환경
+dist/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/_work/
